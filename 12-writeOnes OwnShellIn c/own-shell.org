@@ -1,0 +1,11 @@
+* Write our own shell using c program
+** Parse command line arguments into a string array
+*** Use `strtok` to parse tokens
+** Get a understanding of how to launch child process
+*** Use `execve` system call to launch a process
+** Process communication using wait call
+*** Use `wait` and `WEXITSTATUS` to confirm child has done its work
+
+* References
+** Unix Concepts & Applications By Sumitabha Das
+** Linux Programming Interface By Michael Kerrisk

@@ -1,0 +1,23 @@
+* Development process comprises of
+** Source code compilation
+** Source code execution
+** Test code compilation
+** Test Run
+* Every time, you change a piece of source code, you need to run all the four steps again
+* Comes in, Ant build tool that automates the process
+* First, we will see how to do them with `make`
+* Then, we will migrate to ant
+* Ant uses the following directory structure
+| - root
+     | - src
+          | - java source files
+     | - test
+          | - java test case source files
+     | - build
+          | - classes
+               | - source code class files
+          | - test
+               | - classes
+                    | - test case class files
+* We write four targets
+** compile, run, test-compile, test

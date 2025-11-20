@@ -1,0 +1,11 @@
+* TODO OOUCH A game is made of drawing colored bal ls from an urn
+* TODO Each game consists of sub-games and the entries for each game is made as
+** TODO Game 1: 4 red, 3 blue, 4 green; 1 red, 3 blue, 2 green
+*** TODO Game 1 / draw 1 => 4 red, 3 blue, 4 green
+*** TODO Game 1 / draw 2 => 1 red, 3 blue, 2 green
+* TODO BUG Split each game entry into sub game entries one per row
+ 1. [X] hello world
+ 2. [X] say bye to world
+* TODO Parse the ball count for each color
+* TODO Use calc conditional formatting to highlight cells having more than allowed balls
+

@@ -1,0 +1,17 @@
+* TODO Write tests to calculate e ^ 1 and e ^ -1
+** We use older junit 3.8 version since we like to keep it simple
+** All test cases extend junit.framework.TestCase
+* TODO calculate actual using the taylors' formula,
+|--------+---+---+--------------------------------------------------|
+| Func   | n | x |                                                  |
+|--------+---+---+--------------------------------------------------|
+| exp(x) | 1 | x | 1 + x                                            |
+| exp(x) | 2 | x | 1 + x + x^2 / 2                                  |
+| exp(x) | 3 | x | 1 + x + x^2 / 2 + x^3 / 6                        |
+| exp(x) | 5 | x | 1 + x + x^2 / 2 + x^3 / 6 + x^4 / 24 + x^5 / 120 |
+|--------+---+---+--------------------------------------------------|
+#+TBLFM: $4=taylor( $1, $3, $2 );n3
+** We will use 10 terms for our series
+* TODO calculate expected using inbuilt Math.exp function,
+* expected = Math.exp( 1 ) 
+* TODO assert actuals = expected using junit inbuilt assert calls

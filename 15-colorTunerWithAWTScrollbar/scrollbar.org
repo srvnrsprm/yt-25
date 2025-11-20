@@ -1,0 +1,11 @@
+* Construct AWT Frame with 
+** Color Canvas at the top to display changing colors
+** Three scrollbars at the bottom to take inputs for each color component
+[[file:~/Desktop/pic.jpg]]
+* ColorCanvas extends java.awt.Canvas and overrides its paint method
+* Bottom panel contains three valuePanels where each valuePanel comprises of
+** Label on the left
+** Scrollbar at the center
+** TextField showing scrollbar value at the right
+* Frame implements AdjustmentListener that invokes adjustmentValueChanged 
+* adjustmentValueChanged redraws MyCanvas & updates the TextField values
